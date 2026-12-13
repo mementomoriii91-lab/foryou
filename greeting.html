@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 2nd Anniversary Love ❤️</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: linear-gradient(135deg, #fbfbfb, #ffffff, #ffd1ff);
+            min-height: 100vh;
+            font-family: 'Segoe UI', cursive;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+        .card {
+            background: rgba(203, 10, 211, 0.5019607843137255);
+            padding: 45px;
+            border-radius: 25px;
+            box-shadow: 0 10px 30px rgba(255, 50, 100, 0.3);
+            text-align: center;
+            max-width: 520px;
+            z-index: 10;
+        }
+        h1 {
+            color: #d6336c;
+            font-size: 38px;
+            margin-bottom: 22px;
+        }
+        p {
+            color: #444;
+            font-size: 19px;
+            line-height: 1.9;
+        }
+        .big-heart {
+            font-size: 70px;
+            margin-bottom: 20px;
+        }
+        .heart{
+            position: absolute;
+            font-size: 28px;
+            animation: float 5s infinite ease-in-out;
+        }
+        @keyframes float {
+            0% {
+                bottom: -50px;
+                left: calc(random() * 100%);
+                opacity: 50;
+            }
+            100% {
+                bottom: 110vh;
+                opacity: 100;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="big-heart">❤️</div>
+        <h1>Happy 2nd Anniversary  Love!</h1>
+        <p>
+            Hi love, happy anniversary
+          thankyou for always choosing me
+          kahit na ganito ako kakulit, haha
+          i love you so much mag ingat ka palagi,
+          sana mahintay mo pa na bumalik ako
+          gusto ko na mag bakasyon
+          kaso sobrang tight ng schedule ko e,
+          promise babawi ako pag uwi ko
+          happy 2nd anniversary po
+          mag iingat ka palagi dyan
+          I LOVE YOU SOOOO MUCH❤️❤️❤️
+        </p>
+    </div>
+
+    <script>
+        // Floating hearts animation
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            heart.innerText = '💕';
+            heart.style.left = Math.random() * 100 + '%';
+            heart.style.animationDuration = (Math.random() * 3 + 4) + 's';
+            document.body.appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 7000);
+        }
+        setInterval(createHeart, 450);
+  </script>
+</body>
+</html>
